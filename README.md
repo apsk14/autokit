@@ -2,7 +2,7 @@
 
 [![Static Badge](https://img.shields.io/badge/arXiv-red?logo=arxiv)](https://arxiv.org/abs/2612.13014)
 
-This is the official repository for Auto-Evolved Kits. It is a living, breathing repo with ongoing updates so stay tuned for updates!
+This is the official repository for Auto-Evolved Kits. It is a living, breathing repo with ongoing updates so stay tuned!
 
 - The [manuscript](https://arxiv.org/abs/2612.13014) is up on arxiv
 - We have added the kits we use in the `evolved_kits/` dir
