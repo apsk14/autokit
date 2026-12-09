@@ -10,7 +10,7 @@ This is the official repository for Auto-Evolved Kits. It is a living, breathing
 
 ## Auto-Evolved kits
 
-[kit_teaser_v2.pdf](https://github.com/user-attachments/files/36110335/kit_teaser_v2.pdf)
+<img width="8504" height="5629" alt="kit_teaser_v2" src="https://github.com/user-attachments/assets/3db15682-258b-4403-9b16-1f0ed38f5465" />
 
 **Auto-Evolved kits** are libraries of code automatically optimized by an LLM to help an agent solve a task. In our recent manuscript, we display the effectiveness of kits on nucleic acid design tasks, including RNA inverse folding, where they are having [success](https://x.com/RDasLab/status/2130675179890303414). This repository includes the kits we evolved, nucleic acid design task experiments using the kits, and our recipe for evolving them.
 
