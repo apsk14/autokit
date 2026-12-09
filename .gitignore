@@ -1,0 +1,21 @@
+# Build target for environments and external resources. Never committed: it holds
+# virtualenvs, fetched datasets, built binaries and target packs.
+**/external/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Kit working dirs, shipped empty on purpose.
+
+# Build outputs from the experiment scripts, not shipped files.
+**/refit/results/
+
+# the kit creates these itself (kitenv.py:94-96); they were empty in the published run
+evolved_kits/aso/kit/cache/
+evolved_kits/aso/kit/runs/
+
+# Held back from this release: the harnesses, prompts and replication scripts
+# are still being prepared. Delete these two lines to publish the folder.
+/experiments/
+

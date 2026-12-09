@@ -1,0 +1,14 @@
+# The Python half of this kit's environment. setup.sh installs from this file, so these are
+# the single source of truth for the pins -- edit here, not there.
+#
+# NOTE the ViennaRNA pin below is 2.x, a REFERENCE engine. The judge is ViennaRNA 1.8.5,
+# which is not on PyPI and is built from source by setup.sh. Both are needed.
+[project]
+name = "inv-rna-kit-env"
+version = "1.0.0"
+requires-python = "==3.14.*"
+dependencies = [
+  "numpy==2.5.3",
+  "scipy==1.18.1",
+  "ViennaRNA==2.7.2",
+]

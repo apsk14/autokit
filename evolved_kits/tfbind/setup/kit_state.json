@@ -1,0 +1,12 @@
+{
+  "file": "fitted_state_seed0.pkl",
+  "sha256": "2433e737a951b7602cdb968a18f5b7fb72e21d553bffd6be72e196ae5f193bd8",
+  "bytes": 565563,
+  "pickle_protocol": 5,
+  "task": "tfbind8",
+  "rung": 50.0,
+  "fit_seed": 0,
+  "fit_classes": 16449,
+  "seq_len": 8,
+  "note": "setup's record of the fitted state the kit ships, used by setup.sh to check it. Kept here rather than in the kit: the kit holds the model, not notes about it."
+}

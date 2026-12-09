@@ -1,0 +1,10 @@
+{
+  "file": "core/thermo.py (parameters are inline, not a data file)",
+  "what": "Unified Watson-Crick nearest-neighbour thermodynamic parameters for DNA duplexes: dG37, dH and dS for the 10 distinct base-pair stacks, plus helix initiation and the self-complementarity symmetry correction.",
+  "primary_reference": "SantaLucia, A unified view of polymer, dumbbell, and oligonucleotide DNA nearest-neighbor thermodynamics. PNAS 95(4):1460-1465, 1998.",
+  "also": "Allawi & SantaLucia, Biochemistry 36:10581, 1997, for the underlying UV melting measurements; the same set is the 'unified' parameters used by DINAMelt, UNAFold and most primer-design tools.",
+  "derivation": "Experimental. Optical melting curves (UV absorbance vs temperature) of 108 synthetic oligonucleotide duplexes in 1 M NaCl, reconciling parameter sets from seven laboratories into one. Nothing is simulated.",
+  "leakage": "ADMISSIBLE for this task. The measurements are of bare DNA duplexes in buffer. No protein is present in any experiment that produced these numbers, so they cannot encode the target protein's binding preference, and the table is byte-identical whichever transcription factor is being studied -- the admissibility test we adopted.",
+  "verification": "core/thermo.py reproduces the standard worked example for 5'-CGTTGA-3' (sum of nearest neighbours -7.36, plus initiation 0.98 for the terminal C.G and 1.03 for the terminal A.T, giving dG37 = -5.35 kcal/mol). Physical ordering checks: Tm rises GCGCGCGC 73.1 C > ACGTACGT 51.5 C > AAAAAAAA 28.2 C > ATATATAT 18.6 C, the last pair correctly reflecting that A-tracts stack better than alternating AT. Every quantity is reverse-complement invariant, asserted in tests, as this task requires.",
+  "caveat": "These parameters describe duplex stability, not binding. They are admissible as a primitive precisely because they know nothing about proteins; by the same token they are not a binding model, and any predictive value has to be learned on top of them."
+}

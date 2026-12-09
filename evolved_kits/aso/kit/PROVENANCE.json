@@ -1,0 +1,359 @@
+{
+ "built_utc": "2026-12-08T05:18:30Z",
+ "built_by": "aso/scripts/build_asokit.py",
+ "source_repo_head": "a6609064c24f850ce4ea54213e4449c13e5cbcce",
+ "source_repo_dirty": true,
+ "python": "3.12.13",
+ "n_files": 64,
+ "total_bytes": 12312719,
+ "files": {
+  "README.md": {
+   "sha256": "78cc90c63020fdb3f6556e242a702c751f4fba224006e567decd113ed1111829",
+   "bytes": 4756,
+   "source": "generated"
+  },
+  "kitenv.py": {
+   "sha256": "005ce7742d76bd8a64ac71d0864a95f2750ea262594730790f01dcb30f852e9a",
+   "bytes": 6151,
+   "source": "generated"
+  },
+  "programs/potency/CHANGES.md": {
+   "sha256": "5249a56d804831419e74f0a7763042ebcc547cc584f5ec9ac9048f51b6600dc8",
+   "bytes": 1075,
+   "source": "ribovolve/aso/kit/potency/CHANGES.md"
+  },
+  "programs/potency/aso_features.py": {
+   "sha256": "1a425f1bc88d8bd0e152b8beb817737dfd3edb78b4e7e15ca4c5c382222c88b2",
+   "bytes": 7791,
+   "source": "ribovolve/aso/kit/potency/aso_features.py"
+  },
+  "programs/potency/nucleation.py": {
+   "sha256": "3f63f326f3806e6bd533eb2c1d8344e13ac6ee84e8ac53cb8d9ead507eea464a",
+   "bytes": 4197,
+   "source": "ribovolve/aso/kit/potency/nucleation.py"
+  },
+  "programs/potency/physical_response.py": {
+   "sha256": "dea527c2e5044902e580a07625773a5eaaaa72aaaefe950a654ec4b209e28a51",
+   "bytes": 2569,
+   "source": "ribovolve/aso/kit/potency/physical_response.py"
+  },
+  "programs/potency/render.py": {
+   "sha256": "335368407b5d2c35ac96a88b226fbcecf8ed03a70bbbff64cd33b9f9e6d4c4e7",
+   "bytes": 9930,
+   "source": "ribovolve/aso/kit/potency/render.py"
+  },
+  "programs/potency/screen_ranking.py": {
+   "sha256": "efd61080c2539b13865be4c04c408acc64b4bb7e16810ca4618aee4443b843d0",
+   "bytes": 1744,
+   "source": "ribovolve/aso/kit/potency/screen_ranking.py"
+  },
+  "programs/potency/sequence_response.py": {
+   "sha256": "6e8307856f0d4409d699982b0db7f2f66d3ae1510f259df2bb8377d6908e47f4",
+   "bytes": 8351,
+   "source": "ribovolve/aso/kit/potency/sequence_response.py"
+  },
+  "programs/potency/solver.py": {
+   "sha256": "ad970676e02a3d33f7dcc2f4f6888d9fe90e229a5c1e1227bd3aae1ecbbdc0f2",
+   "bytes": 6448,
+   "source": "ribovolve/aso/kit/potency/solver.py"
+  },
+  "programs/potency/target_context.py": {
+   "sha256": "d18f960223301bd2daa71cea31e9bd52435f84487d6f433e2c105bbf03f5efab",
+   "bytes": 3347,
+   "source": "ribovolve/aso/kit/potency/target_context.py"
+  },
+  "programs/potency/test_nucleation.py": {
+   "sha256": "68f112994aa46f004523da33d49204d661687b4dcacb3257be506dea52aaee9e",
+   "bytes": 2799,
+   "source": "ribovolve/aso/kit/potency/test_nucleation.py"
+  },
+  "programs/potency/test_physical_response.py": {
+   "sha256": "fbfed3f47bf66b1052741971ec0f43ea90a25dd3bdc0484c557438d7bd8b6f58",
+   "bytes": 2816,
+   "source": "ribovolve/aso/kit/potency/test_physical_response.py"
+  },
+  "programs/potency/test_sequence_response.py": {
+   "sha256": "0e1663705845d1e8f0120d94acdbbe126828e2ab702e250c606c99b9ccdb1aa5",
+   "bytes": 5946,
+   "source": "ribovolve/aso/kit/potency/test_sequence_response.py"
+  },
+  "programs/potency/test_solver.py": {
+   "sha256": "30d27379d7fdea23d67f34c1090c80b3b5d1109a0557bd9cd0ded0bd47ae2129",
+   "bytes": 3911,
+   "source": "ribovolve/aso/kit/potency/test_solver.py"
+  },
+  "programs/potency/test_target_context.py": {
+   "sha256": "228ad6d588f3a0c143d47366571630debf9a30fdc5d406bcdf2e75aeac6cfa26",
+   "bytes": 2463,
+   "source": "ribovolve/aso/kit/potency/test_target_context.py"
+  },
+  "programs/tox/CHANGES.md": {
+   "sha256": "fd7f05462adf6e4376f8fe9b317d6083d61096322593a4052c7b73a5ce07f53b",
+   "bytes": 1002,
+   "source": "ribovolve/aso/kit/tox/CHANGES.md"
+  },
+  "programs/tox/MODEL.md": {
+   "sha256": "7a1e32be9e09e545290d99114af4de4763399baa479c356ff68e4e662af8535e",
+   "bytes": 8427,
+   "source": "ribovolve/aso/kit/tox/MODEL.md"
+  },
+  "programs/tox/additive_response.py": {
+   "sha256": "5c7efe8bac3d3926ed7c152e876ee27958b3850a18745d04c567352e986d0e48",
+   "bytes": 3328,
+   "source": "ribovolve/aso/kit/tox/additive_response.py"
+  },
+  "programs/tox/conformational_exposure.py": {
+   "sha256": "060f290e0310156a8fc099a69725a8e42fe996a15868399a968d71748c8c1143",
+   "bytes": 1528,
+   "source": "ribovolve/aso/kit/tox/conformational_exposure.py"
+  },
+  "programs/tox/molecular_features.py": {
+   "sha256": "25a0e8f7f41556a732e077d34471450ef6c7e73f5814904687ef88fa59b4be60",
+   "bytes": 6268,
+   "source": "ribovolve/aso/kit/tox/molecular_features.py"
+  },
+  "programs/tox/recognition_context.py": {
+   "sha256": "510f0f894b5a637fdc7b4a06d0df9364edb4ebcdd1c6265642a9b1982128c724",
+   "bytes": 1216,
+   "source": "ribovolve/aso/kit/tox/recognition_context.py"
+  },
+  "programs/tox/recognition_surfaces.py": {
+   "sha256": "800352401ac9abf4b798fb16770f1273707a390c54682d3ad060d02d5731df14",
+   "bytes": 2306,
+   "source": "ribovolve/aso/kit/tox/recognition_surfaces.py"
+  },
+  "programs/tox/regional_cooperativity.py": {
+   "sha256": "33d03c565d72bdff44ea166fdf5f2131422749eee03086a2b354693e66a11a56",
+   "bytes": 1692,
+   "source": "ribovolve/aso/kit/tox/regional_cooperativity.py"
+  },
+  "programs/tox/render.py": {
+   "sha256": "06fc9a6aa113dc9d91d0609d02b4d487e44affa2cc0bce0baeb74bd2e792ecfe",
+   "bytes": 5162,
+   "source": "ribovolve/aso/kit/tox/render.py"
+  },
+  "programs/tox/solver.py": {
+   "sha256": "7c152623adea44edfed4386dabf6962dcad6932f4e559457dd657b38bf09bd8a",
+   "bytes": 6862,
+   "source": "ribovolve/aso/kit/tox/solver.py"
+  },
+  "programs/tox/validate_solver.py": {
+   "sha256": "3da3cb988166321b57338bd454a225d430ec0fd63458edff6698eddf9988dd69",
+   "bytes": 11629,
+   "source": "ribovolve/aso/kit/tox/validate_solver.py"
+  },
+  "requirements.txt": {
+   "sha256": "fa9a70afdd29d117361952077e04b2bd2ce013aa49215da1b680f8ea78185aa1",
+   "bytes": 411,
+   "source": "generated"
+  },
+  "run.py": {
+   "sha256": "9825d00bae446f91c4c24b0d50d89b7cd4bf59dc9aabf04948821a730cb68647",
+   "bytes": 10385,
+   "source": "generated"
+  },
+  "search/digest.py": {
+   "sha256": "dcd4be0fce5bd48f9364e1819876ee267b8a36b0106f042f387276b1baecb3f4",
+   "bytes": 4436,
+   "source": "ribovolve/aso/search/digest.py"
+  },
+  "search/grammar.py": {
+   "sha256": "a9c7da4912149825f7f78900f1537fa402089cc68fd9873572c4a2de46f51c3c",
+   "bytes": 8845,
+   "source": "ribovolve/aso/search/grammar.py"
+  },
+  "search/objective.py": {
+   "sha256": "2ca953a36768300c3e1b9fd0a3e3f48a9a2e7f3c7d5fd8febe05123a0d9d3c14",
+   "bytes": 20879,
+   "source": "ribovolve/aso/search/objective.py"
+  },
+  "search/offtarget.py": {
+   "sha256": "9f158e995de5d7361de0095bc2bdca906699cf7e794e33d0fe3d6efba5986a50",
+   "bytes": 10232,
+   "source": "ribovolve/aso/search/offtarget.py"
+  },
+  "search/offtarget_premrna.py": {
+   "sha256": "af82c55cba699769c80b85ca1753c9c59d72426129bfaefeb64246601dce7e7a",
+   "bytes": 20902,
+   "source": "ribovolve/aso/search/offtarget_premrna.py"
+  },
+  "search/premrna_fasta.py": {
+   "sha256": "4940b4ca975e84b443e05f69c4aef8fb8fa5aa4da5eaded4bb5bed568231dd94",
+   "bytes": 4902,
+   "source": "ribovolve/aso/search/premrna_fasta.py"
+  },
+  "search/sdgap/prompt_sdgap.py": {
+   "sha256": "30e0bdcff4b693596c6ac3163326d0bfe404322955bc06a6cb1779251db39c27",
+   "bytes": 27512,
+   "source": "ribovolve/aso/search/sdgap/prompt_sdgap.py"
+  },
+  "search/sdgap/run_sdgap.py": {
+   "sha256": "3abe2a3c326456fe19a83abedeb90e58545bb521c63857dbd108f7634c4099e3",
+   "bytes": 18771,
+   "source": "ribovolve/aso/search/sdgap/run_sdgap.py"
+  },
+  "search/sdgap/score_sd.py": {
+   "sha256": "f3fcec3f647d228f40d8087e42d029db41ca3a549660091a1ffab0a7e5f83d88",
+   "bytes": 8348,
+   "source": "ribovolve/aso/search/sdgap/score_sd.py"
+  },
+  "search/sdgap/task_gaplock.py": {
+   "sha256": "6387b2222b90572d65d92f567f5532dfb700a53a8fc1e3067cd3e6119268947e",
+   "bytes": 8391,
+   "source": "ribovolve/aso/search/sdgap/task_gaplock.py"
+  },
+  "search/target.py": {
+   "sha256": "2bcb187a1cd609db378feeb95946f81516c5ae08b5700b198a72acc208d7f6d3",
+   "bytes": 3338,
+   "source": "ribovolve/aso/search/target.py"
+  },
+  "selftest.py": {
+   "sha256": "59e86d93b86392d08399a10506a48e42470fc7286af32ff60351dd5cd558c299",
+   "bytes": 7826,
+   "source": "generated"
+  },
+  "state/FITTED_STATE.md": {
+   "sha256": "96d067385929b64470de34e2d67eb0ac52fd607be90fe98bd482c97e136c84f0",
+   "bytes": 159401,
+   "source": "asokit/run.py fitted-state (rendered by the kit, from the kit's state)"
+  },
+  "state/potency_state.pkl": {
+   "bytes": 6353667,
+   "sha256": "011694946fe6336dc1fcf5891eb903e459645b98b5338d9a68f9a3923deccd2a"
+  },
+  "state/sd_artifact.pkl": {
+   "sha256": "d9af4ce702c1e6e36574ba50a43509dfc0136f31f653425e5d3cd26e649e6b96",
+   "bytes": 5317259,
+   "source": "LASO/aso_tfbind/run_data/abart_baseline.pkl"
+  },
+  "state/tox_state.pkl": {
+   "sha256": "9df76837e9cc4e9602566cfa29663b939351ea88a1397ea7a2495963f0094999",
+   "bytes": 30822,
+   "source": "scripts/freeze_tox_state.py (tox_instances._rows(), default_rng(0))"
+  },
+  "toolkits/core_api/core/__init__.py": {
+   "sha256": "125cdd3eb7573749853f6b54ff3c303644326447628340d83352af286052ff9a",
+   "bytes": 64,
+   "source": "ribovolve/aso/toolkits/core_api/core/__init__.py"
+  },
+  "toolkits/core_api/core/api.py": {
+   "sha256": "77d502b688518d5af585af2c5107eb4b9ad2668a71b7c14e875455a2e304296d",
+   "bytes": 23923,
+   "source": "ribovolve/aso/toolkits/core_api/core/api.py"
+  },
+  "vendor/aso_learn/nn_tm.py": {
+   "sha256": "b5047c12b2c78b2cbb90b119b19aaca5b4f3839fc318e3ccb91ca510f7b8520e",
+   "bytes": 10905,
+   "source": "LASO/aso_learn/nn_tm.py"
+  },
+  "vendor/aso_learn/paths.py": {
+   "sha256": "caca8137b134e7b75231b7bfed90f78a954e7554c1f808bec744900c5e38ecd1",
+   "bytes": 362,
+   "source": "LASO/aso_learn/paths.py"
+  },
+  "vendor/aso_learn/precompute_offtarget.py": {
+   "sha256": "958a4da758470b9c3bb45d4536f6d88870d309d18ce3e60444d91d3839dbafff",
+   "bytes": 9284,
+   "source": "LASO/aso_learn/precompute_offtarget.py"
+  },
+  "vendor/aso_learn/target_intel.py": {
+   "sha256": "e5b995856641e4a0725714e2cfbf88178ca1ffe570b5206ee5d0317f1a556fa0",
+   "bytes": 16987,
+   "source": "LASO/aso_learn/target_intel.py"
+  },
+  "vendor/aso_learn/thermo_precompute.py": {
+   "sha256": "7deab1254ddb764f447bd56da06665487dadcd0b874ba31f456b0ed8ba087be6",
+   "bytes": 4689,
+   "source": "LASO/aso_learn/thermo_precompute.py"
+  },
+  "vendor/aso_learn/thermo_v2.py": {
+   "sha256": "1aeb9e6ef4351e04d299af74a5a402ddd6237efba46f5e081072988b05d28b55",
+   "bytes": 3217,
+   "source": "LASO/aso_learn/thermo_v2.py"
+  },
+  "vendor/helicase/aso_api.py": {
+   "sha256": "e0d992543858384392a799f82a5ca3a23df4151eb2ec3c0073e3e3e3ef5a268a",
+   "bytes": 24451,
+   "source": "LASO/helicase/aso_api.py"
+  },
+  "vendor/helicase/aso_resources.py": {
+   "sha256": "ad9891a99fdde301a8763b0e480608b7fea21433ccfe2b60a168a9a1bc0ed4f5",
+   "bytes": 4407,
+   "source": "LASO/helicase/aso_resources.py"
+  },
+  "vendor/helicase/best/solver.py": {
+   "sha256": "32001084dcdaddc63b7e4c7fef6e979d448a26e181a60f854ef8be452371d0c3",
+   "bytes": 33882,
+   "source": "LASO/helicase/best/solver.py"
+  },
+  "vendor/helicase/best/solver_direct.py": {
+   "sha256": "77c8243bd998aea7e6c43a2120f5fa32b621cc54ca229f1c67efd2edf101974a",
+   "bytes": 5115,
+   "source": "LASO/helicase/best/solver_direct.py"
+  },
+  "vendor/helicase/priors/kielpinski2017_RNASEH1_R4b_2nt_a.txt": {
+   "sha256": "722da6ab04fc9b0c5575cdb2b8b169f075926da2f2e3dbfc10e0d670a85608ed",
+   "bytes": 4217,
+   "source": "LASO/helicase/priors/kielpinski2017_RNASEH1_R4b_2nt_a.txt"
+  },
+  "vendor/helicase/rnaseh_cleavage.py": {
+   "sha256": "75103fa0d442daae65801dd2a017a92995c3c9df669ab973f6c7db352080c4cb",
+   "bytes": 5169,
+   "source": "LASO/helicase/rnaseh_cleavage.py"
+  },
+  "vendor/openrouter.py": {
+   "sha256": "8f3982f401e37c0d4051e83d1f85b0b5ba9ab3efa43bc3cd3ee21389e9227abb",
+   "bytes": 6769,
+   "source": "ribovolve/tfbind/core/openrouter.py"
+  },
+  "vendor/searcher/ctx_builder.py": {
+   "sha256": "d07a8a8d08067275cdc6a6772181795d72596f0358bdaf4501752ff826ac9fec",
+   "bytes": 3367,
+   "source": "LASO/searcher/ctx_builder.py"
+  },
+  "vendor/searcher/feature_compute.py": {
+   "sha256": "204cba8f31630f4a05a39cbae32a04650f8136217e1c136106f5418f7b86f1d1",
+   "bytes": 5507,
+   "source": "LASO/searcher/feature_compute.py"
+  },
+  "vendor/searcher/tools.py": {
+   "sha256": "1885d4c352c42528fbe6ea0bd720e3f3112dc33d6a3d6c6d879b1ea429bf5a1c",
+   "bytes": 4615,
+   "source": "LASO/searcher/tools.py"
+  },
+  "vendor/searcher/transcript.py": {
+   "sha256": "3e082a6f9f82ea409284437a812ab56ddd6cd00c8dd5ff08ca3d5651d835fdd8",
+   "bytes": 5748,
+   "source": "LASO/searcher/transcript.py"
+  }
+ },
+ "scrubbed_from_published_build": {
+  "what": "absolute paths containing a username replaced with /path/to/ placeholders; PROVENANCE source fields made repo-relative. Behaviour-neutral: every one is an environment-variable default that kitenv.py overrides, verified by selftest check 6. state/potency_state.pkl is the one binary change: see `binary` below.",
+  "files": [
+   "PROVENANCE.json",
+   "kitenv.py",
+   "search/objective.py",
+   "search/offtarget.py",
+   "search/offtarget_premrna.py",
+   "search/premrna_fasta.py",
+   "search/sdgap/prompt_sdgap.py",
+   "search/sdgap/run_sdgap.py",
+   "search/sdgap/score_sd.py",
+   "state/potency_state.pkl",
+   "toolkits/core_api/core/api.py",
+   "vendor/aso_learn/paths.py",
+   "vendor/aso_learn/precompute_offtarget.py",
+   "vendor/helicase/aso_api.py",
+   "vendor/helicase/rnaseh_cleavage.py",
+   "vendor/openrouter.py",
+   "vendor/searcher/ctx_builder.py",
+   "vendor/searcher/feature_compute.py"
+  ],
+  "binary": {
+   "state/potency_state.pkl": "re-pickled at protocol 4 to replace the dead `program` key, which held the absolute path of the evolution worktree and so a username. Nothing reads that key -- objective.py reads only `key` and `state`. Verified by selftest: 12 designs x 5 objectives, max |delta| 0."
+  },
+  "metadata": {
+   "PROVENANCE.json": "files['state/sd_artifact.pkl'].source named the drug the published run tested rediscovery of. The kit's own code uses the neutral run_data/ form at search/sdgap/score_sd.py:52, so this was metadata only, never read by the kit. Rewritten to match the code. PROVENANCE.json does not list itself, so selftest check 1 is unaffected."
+  }
+ }
+}

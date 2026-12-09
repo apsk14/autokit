@@ -1,0 +1,27 @@
+{
+  "file": "dnashape_pentamers.csv",
+  "what": "DNAshape pentamer query table: average DNA structural features for each of the 512 reverse-complement-unique 5-mers.",
+  "extracted_by": "scripts/build_shape_table.py",
+  "extracted_on": "2026-11-08",
+  "source_package": {
+    "name": "DNAshapeR",
+    "version": "1.40.0",
+    "repository": "Bioconductor release, src/contrib",
+    "url": "https://bioconductor.org/packages/release/bioc/src/contrib/DNAshapeR_1.40.0.tar.gz",
+    "tarball_sha256": "4581935281062a80169be4e33c96820a07bea2e0ff1a39388468ff6c251bfe5c",
+    "file_within": "src/TableCompiler.cpp, const std::string QueryTable[] (987 rows: 512 over ACGT, 475 methylation variants over M/Q which we drop)"
+  },
+  "primary_reference": "Zhou, Yang, Lu, Chiu, Rohs et al., DNAshape: a method for the high-throughput prediction of DNA structural features on a genomic scale. Nucleic Acids Research 41(W1):W56-W62, 2013.",
+  "derivation": "All-atom Monte Carlo simulations of 2121 free DNA fragments of 12-27 bp, analysed with a modified Curves definition. Each simulated structure was decomposed with a sliding pentamer window; all occurrences of a pentamer were averaged, giving full coverage of the 512 unique pentamers at a mean of 44 occurrences each. Verified against the paper's METHODOLOGY section.",
+  "ep_reference": "Chiu, Rao, Rohs et al., Genome-wide prediction of minor-groove electrostatic potential enables biophysical modeling of protein-DNA binding. Nucleic Acids Research 45(21):12565, 2017. EP is mined from nonlinear Poisson-Boltzmann calculations on DNA structures from the same Monte Carlo simulations.",
+  "leakage": "ADMISSIBLE for this task. No transcription factor, and no protein of any kind, enters the derivation of the columns we keep: the values come from simulations of bare DNA with a generic nucleic-acid force field. The table is byte-identical regardless of which TF is being studied, which is the admissibility test we adopted. It cannot encode the target protein's binding preference because nothing about the target protein was used to compute it.",
+  "columns_excluded_and_why": {
+    "dv[52:71], the 'add xrc' block": "X-RAY CRYSTAL STRUCTURE derived (ProT_xrc, Roll_xrc, MGW_xrc, ...). Zhou et al.'s X-ray dataset is 760 protein-BOUND DNAs plus 46 unbound, so these columns may be a function of protein-DNA complexes -- a measurement of TF binding by another route. EXCLUDED under our rule. Note the paper uses those structures for VALIDATION of the MC-derived table, which does not contaminate the columns we keep; the _xrc columns are a separate matter.",
+    "dv[71:90], the 'add md' block": "Molecular-dynamics derived. Simulation, so probably admissible, but it is a different method with its own provenance that we have not audited. EXCLUDED until we do.",
+    "dv[30:52], the 'add mc' block": "A second Monte Carlo block holding the extended features (Buckle, Shear, Stagger, Opening, Rise, Shift, Tilt, Slide). Same provenance as the kept block and likely admissible, but not needed for the five standard features. Not currently used.",
+    "methylated pentamers (M, Q)": "Not relevant: this task designs are over A/C/G/T."
+  },
+  "columns_kept": "dv[0:30] -- minor groove width, major groove width, propeller twist, Slide, Roll, helix twist (each mean/sd/count) and electrostatic potential. This is exactly the block DNAshapeR's own shapeType='Default' reads for MGW, ProT, Roll, HelT and EP.",
+  "verification": "core/shape.py reproduces the DNAshapeR reference output shipped in the package (inst/extdata/SingleSeqsample.fa.MGW, a 24-nt sequence) to 2 dp at every position including the NA placement. Reverse-complement handling (values unchanged for MGW/ProT/EP, step indices swapped for Roll/HelT) is transcribed from src/prediction.cpp and checked by a test asserting all five features are RC-consistent, which this task requires since its oracle is exactly RC symmetric.",
+  "caveat": "The table gives the structure DNA adopts on its own, not the structure it adopts when bound. Shape readout is a hypothesis about what the protein can sense, not a binding prediction."
+}

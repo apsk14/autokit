@@ -1,0 +1,22 @@
+# Versions are the ones the shipped fitted state was pickled with. They are PINNED
+# deliberately: kit/requirements.txt leaves them open, and its own comment warns that a
+# different scikit-learn or lightgbm may refuse to unpickle state/potency_state.pkl.
+# An unpickle failure is the single most likely reason a fresh install fails selftest.
+[project]
+name = "aso-kit-env"
+version = "1.0.0"
+requires-python = "==3.12.*"
+dependencies = [
+  "numpy==2.4.6",
+  "scipy==1.17.1",
+  "scikit-learn==1.8.0",
+  "lightgbm==4.6.0",
+  "ViennaRNA==2.7.2",
+  # Not in kit/requirements.txt, but the kit does not import without them. Both are
+  # pulled in at module level from vendor/aso_learn/ -- target_intel.py imports requests,
+  # precompute_offtarget.py imports pandas -- on the path score_sd.py takes. Neither is
+  # called when the pack's tables are present: the kit scores offline. The imports still
+  # run, and the originating environment had both, so the kit never noticed.
+  "requests==2.34.2",
+  "pandas==3.0.3",
+]

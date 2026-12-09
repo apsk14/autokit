@@ -1,0 +1,10 @@
+# Python 3.12. Versions are the ones the shipped fitted state was pickled with; a different
+# scikit-learn or lightgbm may refuse to unpickle state/potency_state.pkl or
+# state/sd_artifact.pkl, which is the single most likely reason a fresh install fails
+# selftest check 5.
+numpy
+scipy
+scikit-learn
+lightgbm
+ViennaRNA
+# Nothing else. No network at score time, no external biophysics binary, no BLAST database.

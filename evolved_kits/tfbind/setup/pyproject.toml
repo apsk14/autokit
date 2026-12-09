@@ -1,0 +1,13 @@
+# The Python half of this kit's environment. setup.sh installs from this file, so these
+# are the single source of truth for the pins -- edit here, not there.
+#
+# The kit itself imports only numpy and scipy. scipy is used by setup's verification
+# (Spearman) and by the kit's own experiment scripts, not by solver.score.
+[project]
+name = "tfbind-kit-env"
+version = "1.0.0"
+requires-python = "==3.12.*"
+dependencies = [
+  "numpy==2.4.6",
+  "scipy==1.17.1",
+]

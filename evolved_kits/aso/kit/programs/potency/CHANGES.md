@@ -1,0 +1,5 @@
+Added an additive quadratic B-spline expansion of physical descriptors to learn smooth, saturating efficacy responses without tree-specific feature conjunctions. Selected axes cover binding energetics, ASO structure, target accessibility/opening costs, enzyme-gap scores, GC content, gap length, and total length. Each eligible axis uses unique training quantiles (5–95%) as knots, constant extrapolation, and preserved missing values; sparse or insufficiently variable axes are skipped. Knots remain training-fixed, so scoring does not depend on batch composition.
+
+The expanded descriptors are appended to the existing context for the pairwise-linear sequence component at fit and prediction time; its existing 0.25 correction weight is unchanged. Separately, increased the screen-centered gradient-boosting model from 400 to 900 iterations, retaining its other settings.
+
+Added tests for axis selection, missing/small datasets, boundary saturation, empty batches, and pointwise/permutation-invariant integrated predictions. No held-out performance results are provided.
