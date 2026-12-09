@@ -1,6 +1,6 @@
 # Auto-evolved Kits for Nucleic Acid Design
 
-[![Static Badge](https://img.shields.io/badge/paper-Nature%20Methods-yellow)](https://arxiv.org/abs/2612.13014)
+[![Static Badge](https://img.shields.io/badge/arXiv-red?logo=arxiv)](https://arxiv.org/abs/2612.13014)
 
 This is the official repository for Auto-Evolved Kits. It is a living, breathing repo with ongoing updates so stay tuned for updates!
 
