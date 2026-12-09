@@ -1,11 +1,19 @@
 # Auto-evolved Kits for Nucleic Acid Design
 
-Three kits, one per task, each the folder an agent was handed in the published runs.
+[![Static Badge](https://img.shields.io/badge/paper-Nature%20Methods-yellow)](https://arxiv.org/abs/2612.13014)
 
-A **kit** is a library of code an LLM optimized to help an agent solve a task: evolved
-programs, the domain tools they call, and any fitted state they load. These are preserved
-artifacts, not rewrites -- each `kit/` is what the agent read and ran, assembled by the same
-exclusion rules the original harness applied.
+This is the official repository for Auto-Evolved Kits. It is a living, breathing repo with ongoing updates so stay tuned for updates!
+
+- The [manuscript](https://arxiv.org/abs/2612.13014) is up on arxiv
+- We have added the kits we use in the `evolved_kits/` dir
+- Example experiments and kit evolution recipes are coming within the next few days
+
+## Auto-Evolved kits
+
+[kit_teaser_v2.pdf](https://github.com/user-attachments/files/36110335/kit_teaser_v2.pdf)
+
+**Auto-Evolved kits** are libraries of code automatically optimized by an LLM to help an agent solve a task. In our recent manuscript, we display the effectiveness of kits on nucleic acid design tasks, including RNA inverse folding, where they are having [success](https://x.com/RDasLab/status/2130675179890303414). This repository includes the kits we evolved, nucleic acid design task experiments using the kits, and our recipe for evolving them.
+
 
 ## Layout
 
@@ -54,12 +62,6 @@ calls the kits. That is also where the harnesses and prompts go. The landscape t
 target packs carry true labels for data the kits are measured against, so they must never
 sit anywhere an agent can browse.
 
-> **`experiments/` is coming shortly.** This release is the kits: each one installs,
-> self-verifies and can be handed to an agent. The agent harnesses and prompts that
-> produced the published numbers, the evolution setups that produced the kits, and the
-> replication scripts are being prepared and will follow. Until then, each kit's own
-> `setup/README.md` is the authoritative instruction for running it.
-
 ## Start here
 
     cd evolved_kits/<task>/setup && ./setup.sh
@@ -80,12 +82,6 @@ the right one.
 lightgbm 4.6.0. A different version may refuse to unpickle it, which is the most likely
 reason a fresh install fails the selftest. `setup/pyproject.toml` pins them.
 
-## Not here yet
-
-The agent harnesses and the evolution setups, which land in `experiments/` in a later pass.
-The prompts in particular are optimized artifacts with findings attached, not scaffolding, so
-they ship -- just not inside a kit, where the agent would read them. `experiments/inv_rna/`
-holds that kit's prompt and rules already, since they came packaged with it.
 
 ## License
 
